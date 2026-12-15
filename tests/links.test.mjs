@@ -105,7 +105,7 @@ function airportRows(file) {
   return readFileSync(file, 'utf8')
     .split('\n')
     .filter((line) => line.startsWith('|') && line.includes('register'))
-    .map((line) => line.trim().replace(/\s+/g, ' '))
+    .map((line) => line.trim().replace(/&nbsp;/g, '').replace(/\u2060/g, '').replace(/\s+/g, ' '))
 }
 
 test('airport table in README matches chapter 04', () => {

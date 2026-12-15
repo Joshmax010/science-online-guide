@@ -29,17 +29,17 @@
 
 ## 🗂 目录
 
-| # | 章节 | 网站阅读 | GitHub 阅读 |
+| # | 章节 | 网⁠站⁠阅⁠读&nbsp;&nbsp;&nbsp;&nbsp; | GitHub 阅读 |
 |---|------|----------|-------------|
-| 01 | 为什么需要科学上网 | [阅读](https://science-online-guide.pages.dev/01-why) | [查看](docs/01-why.md) |
-| 02 | 基础概念 | [阅读](https://science-online-guide.pages.dev/02-concepts) | [查看](docs/02-concepts.md) |
-| 03 | 客户端选择 | [阅读](https://science-online-guide.pages.dev/03-clients) | [查看](docs/03-clients.md) |
-| 04 | 机场推荐 | [阅读](https://science-online-guide.pages.dev/04-airports) | [查看](docs/04-airports.md) |
-| 05 | 电脑端操作（Windows / macOS） | [阅读](https://science-online-guide.pages.dev/05-windows) | [查看](docs/05-windows.md) |
-| 06 | 手机配置 | [阅读](https://science-online-guide.pages.dev/06-mobile) | [查看](docs/06-mobile.md) |
-| 07 | 聚合 App 与机场的差异 | [阅读](https://science-online-guide.pages.dev/07-comparison) | [查看](docs/07-comparison.md) |
-| 08 | 常见问题 | [阅读](https://science-online-guide.pages.dev/08-faq) | [查看](docs/08-faq.md) |
-| 09 | 安全与免责 | [阅读](https://science-online-guide.pages.dev/09-safety) | [查看](docs/09-safety.md) |
+| 01 | 为什么需要科学上网 | [阅⁠读](https://science-online-guide.pages.dev/01-why) | [查⁠看](docs/01-why.md) |
+| 02 | 基础概念 | [阅⁠读](https://science-online-guide.pages.dev/02-concepts) | [查⁠看](docs/02-concepts.md) |
+| 03 | 客户端选择 | [阅⁠读](https://science-online-guide.pages.dev/03-clients) | [查⁠看](docs/03-clients.md) |
+| 04 | 机场推荐 | [阅⁠读](https://science-online-guide.pages.dev/04-airports) | [查⁠看](docs/04-airports.md) |
+| 05 | 电脑端操作（Windows / macOS） | [阅⁠读](https://science-online-guide.pages.dev/05-windows) | [查⁠看](docs/05-windows.md) |
+| 06 | 手机配置 | [阅⁠读](https://science-online-guide.pages.dev/06-mobile) | [查⁠看](docs/06-mobile.md) |
+| 07 | 聚合 App 与机场的差异 | [阅⁠读](https://science-online-guide.pages.dev/07-comparison) | [查⁠看](docs/07-comparison.md) |
+| 08 | 常见问题 | [阅⁠读](https://science-online-guide.pages.dev/08-faq) | [查⁠看](docs/08-faq.md) |
+| 09 | 安全与免责 | [阅⁠读](https://science-online-guide.pages.dev/09-safety) | [查⁠看](docs/09-safety.md) |
 
 ---
 
@@ -58,12 +58,12 @@
 
 ## ✈️ 推荐机场一览（推广）
 
-| 机场 | 特点 | 适合人群 | 备注 |
+| 机⁠场&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | 特⁠点&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | 适⁠合⁠人⁠群&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | 备⁠注&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; |
 |---|---|---|---|
-| [一分机场](https://xn--4gqx1hgtfdmt.com/#/register?code=H1NYycCi) | 老牌机场，自用三年多，价格便宜，可以买断流量，不限时间，在市面上属于是少有的套餐模型 | 学生，偶尔使用 | 本机场需要翻墙访问 |
-| [魔戒机场](https://mojie.app/register?aff=H0yhxAKy) | 老牌机场，相同运营商还有八戒机场。此机场套餐只有一次性类的，八戒则是按月付费套餐类型 | 需求量大，留作备用 | 国内直连。导航站：[https://129.226.120.177:8000/](https://129.226.120.177:8000/)<br>邀请码：H0yhxAKy |
-| [八戒机场](https://bajie.la/register?aff=4gA0BHPQ) | 与魔戒相同运营商，套餐为按月付费类型，和魔戒的一次性套餐互补 | 习惯按月付费、长期使用 | 邀请码：4gA0BHPQ |
-| [蓝海加速](https://app.lanhai.in:7779/#/register?code=brnPPIXz) | 这个机场也是自用时间比较久的 节点稳定 流量质量较高 不用翻墙就可以打开 缺点是价格稍贵 | 预算较充足，追求简单稳定人群 | 本机场无需翻墙访问，国内直连 |
+| [一⁠分⁠机⁠场](https://xn--4gqx1hgtfdmt.com/#/register?code=H1NYycCi) | 老牌机场，自用三年多，价格便宜，可以买断流量，不限时间，在市面上属于是少有的套餐模型 | 学生，偶尔使用 | 本机场需要翻墙访问 |
+| [魔⁠戒⁠机⁠场](https://mojie.app/register?aff=H0yhxAKy) | 老牌机场，相同运营商还有八戒机场。此机场套餐只有一次性类的，八戒则是按月付费套餐类型 | 需求量大，留作备用 | 国内直连。导航站：[https://129.226.120.177:8000/](https://129.226.120.177:8000/)<br>邀请码：H0yhxAKy |
+| [八⁠戒⁠机⁠场](https://bajie.la/register?aff=4gA0BHPQ) | 与魔戒相同运营商，套餐为按月付费类型，和魔戒的一次性套餐互补 | 习惯按月付费、长期使用 | 邀请码：4gA0BHPQ |
+| [蓝⁠海⁠加⁠速](https://app.lanhai.in:7779/#/register?code=brnPPIXz) | 这个机场也是自用时间比较久的 节点稳定 流量质量较高 不用翻墙就可以打开 缺点是价格稍贵 | 预算较充足，追求简单稳定人群 | 本机场无需翻墙访问，国内直连 |
 
 > 💡 **iOS 用户**如需 Shadowrocket（小火箭），可联系作者获取美区 ID + 已购账号——见 [04 机场推荐](https://science-online-guide.pages.dev/04-airports) 章节末尾的说明。
 

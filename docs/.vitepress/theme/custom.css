@@ -8,13 +8,19 @@
 
 .vp-doc th,
 .vp-doc td {
-  min-width: 10em;
+  min-width: 6.5em;
 }
 
-/* 第二列多为长文字（特点），给足宽度，行高才不会被拉长 */
-.vp-doc th:nth-child(2),
-.vp-doc td:nth-child(2) {
+/* 4 列表（如机场表）第二列是长文字（特点），给足宽度，行高才不会被拉长 */
+.vp-doc table:has(th:nth-child(4)):not(:has(th:nth-child(5))) th:nth-child(2),
+.vp-doc table:has(th:nth-child(4)):not(:has(th:nth-child(5))) td:nth-child(2) {
   min-width: 24em;
+}
+
+/* 5 列表（如客户端对比）第四列是长文字（特点），同样给足宽度 */
+.vp-doc table:has(th:nth-child(5)) th:nth-child(4),
+.vp-doc table:has(th:nth-child(5)) td:nth-child(4) {
+  min-width: 20em;
 }
 
 .vp-doc th {
@@ -24,5 +30,27 @@
 .vp-doc th:first-child,
 .vp-doc td:first-child {
   min-width: 6em;
-  white-space: nowrap;
+}
+
+/* 电脑端正文够宽，列宽收回正常，整表一屏看全不用横滑 */
+@media (min-width: 768px) {
+  .vp-doc th,
+  .vp-doc td {
+    min-width: 0;
+  }
+
+  .vp-doc table:has(th:nth-child(4)):not(:has(th:nth-child(5))) th:nth-child(2),
+  .vp-doc table:has(th:nth-child(4)):not(:has(th:nth-child(5))) td:nth-child(2) {
+    min-width: 16em;
+  }
+
+  .vp-doc table:has(th:nth-child(5)) th:nth-child(4),
+  .vp-doc table:has(th:nth-child(5)) td:nth-child(4) {
+    min-width: 14em;
+  }
+
+  .vp-doc th:first-child,
+  .vp-doc td:first-child {
+    min-width: 5em;
+  }
 }
