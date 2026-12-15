@@ -57,8 +57,7 @@ npm run docs:dev
 | `package.json` / `package-lock.json` | 命令及依赖版本 | 配套维护 |
 | `scripts/verify-originals.mjs` | 原件 SHA-256 与大小校验 | 工具源码 |
 | `scripts/backup.py` | 导出 ZIP、Git bundle、静态站点和哈希 | 可移植，仅需 Python 标准库 |
-| `tests/` | 原件校验、链接与图片、路径可移植性、备份恢复测试 | 修改对应工具后运行 |
-| `auto-commit.ps1` | Windows 可选提交/推送助手 | 使用脚本所在目录，不固定设备路径 |
+| `tests/` | 原件校验、链接与图片、备份恢复测试 | 修改对应工具后运行 |
 
 `node_modules/`、`docs/.vitepress/dist/`、`docs/.vitepress/cache/` 不提交。维护文档和 `originals/` 在站点根 `docs/` 之外，不会被 VitePress 当作网站页面。
 
@@ -94,7 +93,7 @@ git ls-remote origin refs/heads/main
 
 本地无提交身份时，在该仓库配置自己的 `user.name` 和 GitHub 设置中的 noreply 邮箱；读取公开仓库不需要登录，推送需要写权限和自己的 GitHub 认证。
 
-`auto-commit.ps1` 会自动暂存项目里的改动并推送，使用前先审查 Git 状态。直接手工执行 Git 命令更容易控制提交范围。任何失败都应看完整日志与退出码，不能用管道末尾命令的成功冒充构建或推送成功。
+提交一律手工执行 Git 命令，只暂存明确审查过的文件，不用自动暂存全部改动的脚本。任何失败都应看完整日志与退出码，不能用管道末尾命令的成功冒充构建或推送成功。
 
 推送并不等于网页已经部署。进入 Cloudflare Pages，找到与远端提交匹配的部署，查看构建、发布结果；完成后再验证页面/浏览器端行为。详细配置见 [DEPLOY.md](DEPLOY.md)。
 
@@ -146,7 +145,7 @@ Git 全局代理、编辑器、Hermes 配置和系统软件不在仓库。新设
 - 不蒜子首次打开、站内返回首页的实际计数行为，以及跨域脚本是否加载成功，需浏览器验证。
 - `docs/404.md` 使用 `layout: not-found`，实际中文内容是否被默认布局展示需浏览器复核。
 - 首页「内容最后更新」已改为动态生成（2026-11-20 起）：构建时由 `docs/.vitepress/config.ts` 取仓库最新提交日期（北京时间，取不到 Git 历史时用构建当天），经 `theme.siteLastUpdated` 注入首页，不再手工维护。它反映的是最近一次推送的日期，不代表教程内容已逐章复核。
-- 本次按锁文件重新审计时 `npm audit` 报告 6 项依赖告警（2 moderate、4 high），涉及 Vue/server-renderer/source-map-js 以及 Vite/esbuild/VitePress。部分有兼容更新，部分没有现成自动修复路径。迁移保持锁定依赖，未偷偷升级；开发服务器只绑定本机，后续独立评估升级，避免随意 `npm audit fix --force`。
+- 依赖告警：2026-12-15 在现有依赖范围内升级锁文件（Vue 3.5.41→3.5.47、source-map-js 1.2.1→1.3.0 等），`npm audit` 由 6 项（2 moderate、4 high）降到 3 项（2 moderate、1 high）。剩余 esbuild、Vite、VitePress 三项在 VitePress 1.6.4 的依赖范围内没有修复版本（其 Vite 范围为 ^5.4.14，修复需 Vite ≥6.4.4 或 VitePress 2），不强行跨大版本、不随意 `npm audit fix --force`；开发服务器只绑定本机，等 VitePress 稳定版更新后再评估。
 
 ## 8. ZIP 与离线历史备份
 
