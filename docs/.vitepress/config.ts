@@ -74,7 +74,7 @@ export default defineConfig({
           { text: '02 基础概念', link: '/02-concepts' },
           { text: '03 客户端选择', link: '/03-clients' },
           { text: '04 机场推荐', link: '/04-airports' },
-          { text: '05 Windows 操作（Clash Verge Rev）', link: '/05-windows' },
+          { text: '05 电脑端操作（Windows / macOS）', link: '/05-windows' },
           { text: '06 手机配置', link: '/06-mobile' },
           { text: '07 聚合 App 与机场的差异', link: '/07-comparison' },
           { text: '08 常见问题', link: '/08-faq' },

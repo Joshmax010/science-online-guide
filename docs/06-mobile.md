@@ -1,4 +1,4 @@
-[← 上一篇：05 Windows 操作（Clash Verge Rev）](05-windows.md)
+[← 上一篇：05 电脑端操作（Windows / macOS）](05-windows.md)
 
 ---
 
@@ -100,4 +100,4 @@ iOS 没有免费的开源 Clash 客户端，主流是付费的 Stash 或 Shadowr
 
 ---
 
-[← 上一篇：05 Windows 操作（Clash Verge Rev）](05-windows.md) ｜ [下一篇：07 聚合 App 与机场的差异 →](07-comparison.md)
+[← 上一篇：05 电脑端操作（Windows / macOS）](05-windows.md) ｜ [下一篇：07 聚合 App 与机场的差异 →](07-comparison.md)

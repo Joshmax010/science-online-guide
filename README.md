@@ -35,7 +35,7 @@
 | 02 | 基础概念 | [阅读](https://science-online-guide.pages.dev/02-concepts) | [查看](docs/02-concepts.md) |
 | 03 | 客户端选择 | [阅读](https://science-online-guide.pages.dev/03-clients) | [查看](docs/03-clients.md) |
 | 04 | 机场推荐 | [阅读](https://science-online-guide.pages.dev/04-airports) | [查看](docs/04-airports.md) |
-| 05 | Windows 操作 | [阅读](https://science-online-guide.pages.dev/05-windows) | [查看](docs/05-windows.md) |
+| 05 | 电脑端操作（Windows / macOS） | [阅读](https://science-online-guide.pages.dev/05-windows) | [查看](docs/05-windows.md) |
 | 06 | 手机配置 | [阅读](https://science-online-guide.pages.dev/06-mobile) | [查看](docs/06-mobile.md) |
 | 07 | 聚合 App 与机场的差异 | [阅读](https://science-online-guide.pages.dev/07-comparison) | [查看](docs/07-comparison.md) |
 | 08 | 常见问题 | [阅读](https://science-online-guide.pages.dev/08-faq) | [查看](docs/08-faq.md) |
@@ -51,7 +51,7 @@
 2. [02 基础概念](https://science-online-guide.pages.dev/02-concepts) — 理解「客户端、机场、订阅」是什么
 3. [04 机场推荐](https://science-online-guide.pages.dev/04-airports) — 选一个机场注册
 4. [03 客户端选择](https://science-online-guide.pages.dev/03-clients) — 选你的设备对应客户端
-5. [05 Windows / 06 手机](https://science-online-guide.pages.dev/05-windows) — 跟着图文走一遍
+5. [05 电脑端 / 06 手机](https://science-online-guide.pages.dev/05-windows) — 跟着图文走一遍
 6. [08 常见问题](https://science-online-guide.pages.dev/08-faq) — 卡住了来这查
 
 ---

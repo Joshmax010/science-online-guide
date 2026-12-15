@@ -50,7 +50,7 @@ const { theme } = useData()
 | [02 基础概念](02-concepts.md) | 墙、代理、加密、节点、机场、订阅……一次搞懂 |
 | [03 客户端选择](03-clients.md) | Clash 系 / v2ray 系对比，各平台怎么选 |
 | [04 机场推荐](04-airports.md) | 怎么判断机场靠不靠谱 + 实测推荐清单 |
-| [05 Windows 操作（Clash Verge Rev）](05-windows.md) | 从下载到连接，六步跑通 |
+| [05 电脑端操作（Windows / macOS）](05-windows.md) | 从下载到连接，六步跑通 |
 | [06 手机配置](06-mobile.md) | 安卓（v2rayNG）+ iPhone（Shadowrocket）全流程 |
 | [07 聚合 App 与机场的差异](07-comparison.md) | 省事 vs 省钱，该怎么选 |
 | [08 常见问题](08-faq.md) | 连不上、速度慢、下载失败……逐个排查 |
@@ -63,7 +63,7 @@ const { theme } = useData()
 已经等不及了？三步直接上手：
 
 1. 去 [04 机场推荐](04-airports.md) 选一个机场，购买并拿到订阅链接
-2. 按 [05 Windows 操作](05-windows.md) 或 [06 手机配置](06-mobile.md) 装好客户端
+2. 按 [05 电脑端操作](05-windows.md) 或 [06 手机配置](06-mobile.md) 装好客户端
 3. 遇到问题先查 [08 常见问题](08-faq.md)
 
 > ⚠️ **法律与风险提示**：不同地区对网络访问工具的规定不同。使用前请了解并遵守你所在地区的法律法规。详见 [安全与免责](09-safety.md)。
