@@ -3,6 +3,7 @@ import DefaultTheme from 'vitepress/theme'
 import { h, onMounted, watch, nextTick } from 'vue'
 import { useRoute } from 'vitepress'
 import mediumZoom from 'medium-zoom'
+import './custom.css'
 
 // giscus 评论：直接渲染 script 标签，让浏览器执行
 function Comments() {

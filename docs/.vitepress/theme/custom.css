@@ -1,0 +1,28 @@
+/* 表格在窄屏上横向滚动，不把每列挤成竖排 */
+.vp-doc table {
+  display: block;
+  width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+.vp-doc th,
+.vp-doc td {
+  min-width: 10em;
+}
+
+/* 第二列多为长文字（特点），给足宽度，行高才不会被拉长 */
+.vp-doc th:nth-child(2),
+.vp-doc td:nth-child(2) {
+  min-width: 24em;
+}
+
+.vp-doc th {
+  white-space: nowrap;
+}
+
+.vp-doc th:first-child,
+.vp-doc td:first-child {
+  min-width: 6em;
+  white-space: nowrap;
+}
