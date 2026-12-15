@@ -100,7 +100,7 @@
 
 ### 常见术语速查
 
-|术语|一句话解释|
+| 术⁠语&nbsp;&nbsp;&nbsp;&nbsp; | 一⁠句⁠话⁠解⁠释&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; |
 |---|---|
 |代理|帮你中转访问的中间服务器|
 |加密|把数据变成乱码，保护传输内容|

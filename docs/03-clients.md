@@ -20,7 +20,7 @@
 
 ### 各客户端对比
 
-|客户端|平台|开源|特点|推荐度|
+| 客⁠户⁠端&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | 平⁠台&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | 开⁠源 | 特⁠点&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | 推⁠荐⁠度 |
 |---|---|---|---|---|
 |Clash Verge Rev|Windows / macOS|是|界面现代、功能全、活跃维护，当前 Clash 系首选|★★★★★|
 |FlClash|Windows / macOS / 安卓 / iOS|是|跨平台，界面简洁，新手友好|★★★★|

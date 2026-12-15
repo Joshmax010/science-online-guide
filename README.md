@@ -29,7 +29,7 @@
 
 ## 🗂 目录
 
-| # | 章节 | 网⁠站⁠阅⁠读&nbsp;&nbsp;&nbsp;&nbsp; | GitHub 阅读 |
+| # | 章节 | 网⁠站⁠阅⁠读 | GitHub&nbsp;阅⁠读 |
 |---|------|----------|-------------|
 | 01 | 为什么需要科学上网 | [阅⁠读](https://science-online-guide.pages.dev/01-why) | [查⁠看](docs/01-why.md) |
 | 02 | 基础概念 | [阅⁠读](https://science-online-guide.pages.dev/02-concepts) | [查⁠看](docs/02-concepts.md) |

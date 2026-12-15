@@ -12,7 +12,7 @@
 
 ### 两种方案对比
 
-|对比项|机场 + 开源客户端|聚合 App（如快连 VPN）|
+| 对⁠比⁠项&nbsp;&nbsp;&nbsp;&nbsp; | 机⁠场⁠ ⁠+⁠ ⁠开⁠源⁠客⁠户⁠端&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | 聚⁠合⁠ ⁠A⁠p⁠p⁠（⁠如⁠快⁠连⁠ ⁠V⁠P⁠N⁠）&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; |
 |---|---|---|
 |使用门槛|需要装客户端、导入订阅|下载 app 直接用|
 |节点选择|自己选节点、可切换|自动选择，一般不可自定义|

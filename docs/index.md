@@ -44,7 +44,7 @@ const { theme } = useData()
 
 ## 📖 目录
 
-| 章节 | 内容 |
+| 章⁠节&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | 内⁠容&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; |
 |------|------|
 | [01 为什么需要科学上网](01-why.md) | 使用场景、能带来什么、需要知道的风险 |
 | [02 基础概念](02-concepts.md) | 墙、代理、加密、节点、机场、订阅……一次搞懂 |
@@ -74,7 +74,7 @@ const { theme } = useData()
 
 发现错误、步骤过时、或想贡献内容？欢迎前往 [GitHub 仓库](https://github.com/Joshmax010/science-online-guide) 提 [Issue](https://github.com/Joshmax010/science-online-guide/issues) 或 [PR](https://github.com/Joshmax010/science-online-guide/pulls)。
 
-| 渠道 | 链接 |
+| 渠⁠道&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | 链⁠接&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; |
 |------|------|
 | 🐛 提交问题 / 反馈错误 | [GitHub Issues](https://github.com/Joshmax010/science-online-guide/issues) |
 | 📖 在线阅读源文件 | [docs/ 目录](https://github.com/Joshmax010/science-online-guide/tree/main/docs) |

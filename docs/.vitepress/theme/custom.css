@@ -53,4 +53,10 @@
   .vp-doc td:first-child {
     min-width: 5em;
   }
+
+  /* 表头为 GitHub 渲染垫的空白在网站端会撑宽列，电脑端封顶 */
+  .vp-doc th {
+    max-width: 16em;
+    overflow: hidden;
+  }
 }
