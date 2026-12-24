@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://science-online-guide.pages.dev/sitemap.xml
+Sitemap: https://guide.joshmax010.com/sitemap.xml
