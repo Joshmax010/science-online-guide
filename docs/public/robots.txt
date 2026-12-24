@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://guide.joshmax010.com/sitemap.xml
+Sitemap: https://vpn.joshmax010.com/sitemap.xml

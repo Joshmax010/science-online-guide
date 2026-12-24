@@ -1,6 +1,6 @@
 # Cloudflare Pages 部署与账号迁移
 
-- 现有网站：<https://guide.joshmax010.com>
+- 现有网站：<https://vpn.joshmax010.com>
 - 源码仓库：<https://github.com/Joshmax010/science-online-guide>
 
 换电脑接手先读 [MAINTENANCE.md](MAINTENANCE.md)。本说明使用相对路径，不依赖旧电脑目录；免费托管不代表所有地区、运营商下始终可达。

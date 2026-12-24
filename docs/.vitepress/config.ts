@@ -37,22 +37,22 @@ export default defineConfig({
     ['meta', { property: 'og:type', content: 'website' }],
     ['meta', { property: 'og:title', content: '科学上网完全指南' }],
     ['meta', { property: 'og:description', content: '写给零基础小白的开放教程：开源客户端搭配机场，5 分钟跑通第一次。全平台图文教程 + 机场实测推荐。' }],
-    ['meta', { property: 'og:url', content: 'https://guide.joshmax010.com/' }],
+    ['meta', { property: 'og:url', content: 'https://vpn.joshmax010.com/' }],
     ['meta', { property: 'og:site_name', content: '科学上网完全指南' }],
     ['meta', { property: 'og:locale', content: 'zh_CN' }],
-    ['meta', { property: 'og:image', content: 'https://guide.joshmax010.com/og-cover-d.jpg' }],
+    ['meta', { property: 'og:image', content: 'https://vpn.joshmax010.com/og-cover-d.jpg' }],
     ['meta', { property: 'og:image:width', content: '1200' }],
     ['meta', { property: 'og:image:height', content: '630' }],
     ['meta', { property: 'og:image:alt', content: '科学上网完全指南' }],
     ['meta', { name: 'twitter:card', content: 'summary_large_image' }],
-    ['meta', { name: 'twitter:image', content: 'https://guide.joshmax010.com/og-cover-i.jpg' }],
+    ['meta', { name: 'twitter:image', content: 'https://vpn.joshmax010.com/og-cover-i.jpg' }],
     ['meta', { name: 'twitter:title', content: '科学上网完全指南' }],
     ['meta', { name: 'twitter:description', content: '写给零基础小白的开放教程：开源客户端搭配机场，5 分钟跑通第一次。' }],
   ],
 
   // SEO：自动生成 sitemap.xml
   sitemap: {
-    hostname: 'https://guide.joshmax010.com',
+    hostname: 'https://vpn.joshmax010.com',
   },
 
   lastUpdated: true,

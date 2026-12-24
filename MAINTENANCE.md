@@ -6,7 +6,7 @@
 
 - 名称：《科学上网完全指南》，面向零基础读者的九章图文教程。
 - 仓库：<https://github.com/Joshmax010/science-online-guide>，默认分支 `main`。
-- 在线站点：<https://guide.joshmax010.com>。
+- 在线站点：<https://vpn.joshmax010.com>。
 - 技术：VitePress + Vue，静态网站，GitHub 托管源码，Cloudflare Pages 构建部署。
 - 原始文件在 `originals/`；当前阅读/发布版本在 `docs/`，二者有格式、链接及少量已授权文字修正差异。
 - 作者说明：README 致谢对象为 Muse（2026-11-20 作者定，此前版本致谢 Claude 与 Hermes Agent，以 Git 历史为准）。致谢不意味着 AI 有独立 GitHub 提交身份。
@@ -103,7 +103,7 @@ git ls-remote origin refs/heads/main
 
 ### Cloudflare Pages
 
-现有地址为 `guide.joshmax010.com`，连接 GitHub 的 `main`；构建命令 `npm run docs:build`，输出 `docs/.vitepress/dist`，项目根目录为仓库根。
+现有地址为 `vpn.joshmax010.com`，连接 GitHub 的 `main`；构建命令 `npm run docs:build`，输出 `docs/.vitepress/dist`，项目根目录为仓库根。
 
 Cloudflare 账号、GitHub App 授权、生产环境变量、项目关联和 Web Analytics 的后台数据属于云端账户，不在 Git 克隆/ZIP 内。换电脑仍用原账户时，现有云端项目无需重建；新账户/Fork 要重新授权和创建 Pages 项目。迁移不会把云端账户控制权交给一个源码包。
 
