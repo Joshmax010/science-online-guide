@@ -81,6 +81,12 @@ export default defineConfig({
           { text: '09 安全与免责', link: '/09-safety' },
         ],
       },
+      {
+        text: '机场测评',
+        items: [
+          { text: '月兔 Tsuki 测评', link: '/review-yuetu-tsuki' },
+        ],
+      },
     ],
 
     socialLinks: [

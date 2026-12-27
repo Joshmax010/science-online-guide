@@ -34,20 +34,20 @@
 
 **日常查资料、刷社交。** 要求最低，稳定便宜就行。偶尔用的人可以考虑一次性流量包，不用按月续费；天天用的人再看月付套餐的流量和设备数够不够。
 
-拿不准就先买最小的套餐试：晚高峰连上，打开你真正要用的那个服务，确认能用、速度够，再决定要不要长期买。下面推荐清单里的机场是作者长期自用的，没有逐家做过流媒体和 AI 工具的解锁实测，所以这里不标具体解锁结论；以后收录的测评机场会把实测结果写清楚。
+拿不准就先买最小的套餐试：晚高峰连上，打开你真正要用的那个服务，确认能用、速度够，再决定要不要长期买。推荐表里月兔的晚高峰速度和解锁检测结果写在 [月兔 Tsuki 测评](review-yuetu-tsuki.md) 里，其余服务商没有逐家做过解锁实测，这里不标具体解锁结论。
 
 ---
 
 ### 推荐清单
 
-> 以下为作者长期自用的机场，会随运营情况更新。链接带邀请参数，通过链接注册，作者可能获得返利，不影响你的价格。
+> 以下为当前推荐服务商，会随运营情况更新。链接带邀请参数，通过链接注册，作者可能获得返利，不影响你的价格。月兔 Tsuki 为 2026 年 12 月实测后新加入，测试账号由服务商提供，实测报告见 [月兔 Tsuki 测评](review-yuetu-tsuki.md)。
 
 | 机⁠场&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | 特⁠点&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | 适⁠合⁠人⁠群&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | 备⁠注&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; |
 |---|---|---|---|
 | [一⁠分⁠机⁠场](https://xn--4gqx1hgtfdmt.com/#/register?code=H1NYycCi) | 老牌机场，自用三年多，价格便宜，可以买断流量，不限时间，在市面上属于是少有的套餐模型 | 学生，偶尔使用 | 本机场需要翻墙访问 |
 | [魔⁠戒⁠机⁠场](https://mojie.app/register?aff=H0yhxAKy) | 老牌机场，相同运营商还有八戒机场。此机场套餐只有一次性类的，八戒则是按月付费套餐类型 | 需求量大，留作备用 | 国内直连。导航站：[https://129.226.120.177:8000/](https://129.226.120.177:8000/)<br>邀请码：H0yhxAKy |
 | [八⁠戒⁠机⁠场](https://bajie.la/register?aff=4gA0BHPQ) | 与魔戒相同运营商，套餐为按月付费类型，和魔戒的一次性套餐互补 | 习惯按月付费、长期使用 | 邀请码：4gA0BHPQ |
-| [蓝⁠海⁠加⁠速](https://app.lanhai.in:7779/#/register?code=brnPPIXz) | 这个机场也是自用时间比较久的 节点稳定 流量质量较高 不用翻墙就可以打开 缺点是价格稍贵 | 预算较充足，追求简单稳定人群 | 本机场无需翻墙访问，国内直连 |
+| [月⁠兔⁠ Tsuki](https://tsuki-luna.net/tsuki/?ref=PZA9XT) | 2026 年 9 月开始运营的新机场，Hysteria2 协议。实测畅享香港、新加坡晚高峰 80Mb/s 上下，日本晚高峰弱；Luna 专线只有日本备用 2 稳 | 愿意小额尝鲜、主要用香港/新加坡节点的人 | 新机场先小额试，别年付；退款政策对方未提供。[测评](review-yuetu-tsuki.md) |
 
 ![capture_20260816144430590.png](./images/capture_20260816144430590.webp)
 
